@@ -14,6 +14,10 @@ Support teams often spend valuable time searching historical incidents, internal
 
 The architecture separates document ingestion from question processing, allowing each workload to scale independently. Authorization is enforced before retrieval and checked again before response delivery.
 
+<img width="2527" height="1197" alt="image" src="https://github.com/user-attachments/assets/485f417c-677c-463c-9132-b84b38b67bdb" />
+
+
+
 ## Architecture
 
 ![AWS RAG infrastructure architecture](docs/architecture.svg)
